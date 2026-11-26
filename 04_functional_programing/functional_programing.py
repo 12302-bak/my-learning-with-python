@@ -219,9 +219,9 @@ def fun(a, b, c):
 
 f = functools.partial(fun, b=2)
 print(f(1, c=3))
-# print(f(1, b=4, 3))  放开后有语法错误
-print(f(1, 4, 3))
-print(f(1, 3))
+# print(f(1, b=4, 3))   放开后有语法错误
+# print(f(1, 4, 3))     TypeError: fun() got multiple values for argument 'b'
+# print(f(1, 3))
 
 
 # max2 = functools.partial(max, 10)

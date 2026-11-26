@@ -3,6 +3,7 @@
 
 # from types import MethodType
 from enum import Enum, unique
+
 from all_test.metaclass_test import Model
 
 
